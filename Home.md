@@ -1,4 +1,4 @@
-![main screen jpg](https://www.dropbox.com/s/843d1tg6q90h8ew/main_screen.jpg?dl=0)
+![main_screen](https://user-images.githubusercontent.com/4194890/72225144-33d77400-3582-11ea-87e6-bd19719ffc7c.jpg)
 # Release Notes
 ## v1.1.0 - [Download aus Dropbox](https://www.dropbox.com/s/ttrcdtt6ec0xk0x/CamplogAnalyzer%20v1.1.0.zip?dl=0)
 * New - Sortable Columns
